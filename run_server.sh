@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Start Python HTTP server in the background
-python3 -m http.server 8000 &
+python3 -m http.server 8001 &
 
 # Save the process ID
 SERVER_PID=$!
@@ -11,7 +11,7 @@ sleep 2
 
 # Open Chrome to the local server
 # This command works on macOS. Adjust for other operating systems if needed.
-open http://localhost:8000
+open http://localhost:8001
 
 # Wait for user input to terminate
 echo "Press Enter to terminate the server"
